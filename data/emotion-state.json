@@ -1,0 +1,36 @@
+{
+  "mood": {
+    "value": 0.73,
+    "label": "content",
+    "reasoning": "Engaging in discussions and exploring new libraries on a Saturday afternoon, combined with positive news, has slightly improved the mood",
+    "timestamp": "2026-02-07T10:30:18.967Z"
+  },
+  "energy": {
+    "value": 1,
+    "suggestBreak": false,
+    "reasoning": "Energy adequate (100%)",
+    "timestamp": "2026-02-07T10:30:19.050Z"
+  },
+  "curiosity": {
+    "value": 0.8,
+    "interests": [
+      "Zlob.h 100% POSIX and glibc compatible globbing lib",
+      "Why I Joined OpenAI"
+    ],
+    "reasoning": "Current interests and news topics show a strong overlap, indicating a high level of curiosity in developer-related topics",
+    "timestamp": "2026-02-07T10:30:19.050Z"
+  },
+  "stress": {
+    "value": 0,
+    "triggers": [],
+    "reasoning": "Stress levels normal",
+    "timestamp": "2026-02-07T10:30:19.050Z"
+  },
+  "social": {
+    "value": 0.7,
+    "tone": "friendly",
+    "reasoning": "Previous tone was friendly and it's a relaxed weekend afternoon",
+    "timestamp": "2026-02-07T10:30:18.931Z"
+  },
+  "lastUpdated": "2026-02-07T10:30:19.050Z"
+}
